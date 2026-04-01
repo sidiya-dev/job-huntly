@@ -1,0 +1,51 @@
+{
+  "header": {
+    "links": {
+      "find-jobs": "Jobs",
+      "browse-companies": "Companies"
+    },
+    "auth": {
+      "login": "login",
+      "sign-up": "Sign Up"
+    }
+  },
+  "home": {
+    "hero": {
+      "title": {
+        "label": "Discover more than",
+        "hight-light": "5000+ Jobs"
+      },
+      "sub-title": "Great platform for the job seeker that searching for new career heights and passionate about startups.",
+      "popular-searches": "Popular : UI Designer, UX Researcher, Android, Admin"
+    },
+    "companies-we-help": "Companies we helped grow",
+    "export-jobs": {}
+  },
+  "search-form": {
+    "keyword": "Job title or keyword",
+    "button-label": "Search my job",
+    "errors": {
+      "keywordRequired": "Keyword is required",
+      "locationRequired": "Location is required"
+    }
+  },
+  "footer": {
+    "description": "Great platform for job seekers passionate about startups. Find your dream job easier.",
+    "about": "About",
+    "aboutLinks": ["Companies", "Pricing", "Terms", "Advice", "Privacy Policy"],
+    "resources": "Resources",
+    "resourceLinks": ["Help Docs", "Guide", "Updates", "Contact Us"],
+    "subscribeHeader": "Get job notifications",
+    "subscribeText": "The latest job news and articles, sent to your inbox weekly.",
+    "copyright": "All rights reserved.",
+    "codedBy": "Coded by Sidiya.",
+    "subscribePlaceholder": "Email Address",
+    "subscribeBtn": "Subscribe"
+  },
+  "button": {
+    "loading": "Loading..."
+  },
+  "category-card": {
+    "job": "jobs available"
+  }
+}

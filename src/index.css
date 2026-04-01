@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-neutrals-0 dark:bg-neutrals-100 font-epilogue;
+}

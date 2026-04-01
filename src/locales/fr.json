@@ -1,0 +1,56 @@
+{
+  "header": {
+    "links": {
+      "find-jobs": "Emplois",
+      "browse-companies": "Entreprises"
+    },
+    "auth": {
+      "login": "Connexion",
+      "sign-up": "Inscription"
+    }
+  },
+  "home": {
+    "hero": {
+      "title": {
+        "label": "Découvrez plus de",
+        "hight-light": "5000+ emplois"
+      },
+      "sub-title": "Une excellente plateforme pour les chercheurs d'emploi cherchant de nouvelles opportunités de carrière et passionnés par les startups.",
+      "popular-searches": "Populaires : UI Designer, UX Researcher, Android, Admin"
+    },
+    "companies-we-help": "Entreprises que nous avons aidées à croître"
+  },
+  "search-form": {
+    "keyword": "Intitulé du poste ou mot-clé",
+    "button-label": "Rechercher mon emploi",
+    "errors": {
+      "keywordRequired": "Le mot-clé est requis",
+      "locationRequired": "La localisation est requise"
+    }
+  },
+  "footer": {
+    "description": "Une excellente plateforme pour les chercheurs d'emploi passionnés par les startups. Trouvez votre emploi de rêve plus facilement.",
+    "about": "À propos",
+    "aboutLinks": [
+      "Entreprises",
+      "Tarification",
+      "Conditions",
+      "Conseils",
+      "Politique de confidentialité"
+    ],
+    "resources": "Ressources",
+    "resourceLinks": ["Docs d'aide", "Guide", "Mises à jour", "Contactez-nous"],
+    "subscribeHeader": "Recevez les notifications d'emploi",
+    "subscribeText": "Les dernières nouvelles et articles sur l'emploi, envoyés chaque semaine dans votre boîte de réception.",
+    "copyright": "Tous droits réservés.",
+    "codedBy": "Codé par Sidiya.",
+    "subscribePlaceholder": "Adresse e-mail",
+    "subscribeBtn": "S'abonner"
+  },
+  "button": {
+    "loading": "Chargement..."
+  },
+  "category-card": {
+    "job": "emplois disponibles"
+  }
+}
